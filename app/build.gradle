@@ -1,0 +1,8 @@
+plugins{id 'com.android.application'}
+android{namespace 'vn.phamvinhkhang.sanrobot'
+ compileSdk 34
+ defaultConfig{applicationId 'vn.phamvinhkhang.sanrobot'
+  minSdk 24
+  targetSdk 34
+  versionCode 1
+  versionName '1.0'}}
